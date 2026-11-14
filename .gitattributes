@@ -1,0 +1,26 @@
+# 二进制文件：明确标记，避免别人的 Git 把换行符转换套到二进制上导致文件损坏
+*.pt      binary
+*.jar     binary
+*.class   binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.ico     binary
+*.ttf     binary
+*.woff    binary
+*.woff2   binary
+*.eot     binary
+
+# Windows 批处理必须保持 CRLF
+*.bat     text eol=crlf
+
+# 源码统一按文本处理（仓库里存 LF，检出时按各平台默认）
+*.java    text
+*.jsp     text
+*.py      text
+*.sql     text
+*.md      text
+*.json    text
+*.properties text
+*.xml     text
