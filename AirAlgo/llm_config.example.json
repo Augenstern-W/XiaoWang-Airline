@@ -1,0 +1,8 @@
+{
+  "_说明": "复制本文件为 llm_config.json 再填自己的 key（llm_config.json 已在 .gitignore 里，不要提交）。也可以不改文件，直接用环境变量 AIRLLM_BASE / AIRLLM_KEY / AIRLLM_MODEL。key 留空时客服退化为关键词规则、行李识别退化为纯 YOLO，功能不受影响。",
+  "base": "https://open.bigmodel.cn/api/paas/v4",
+  "key": "在这里填你的APIKey",
+  "model": "glm-4-flash",
+  "visionModel": "glm-4.1v-thinking-flash",
+  "polish": false
+}

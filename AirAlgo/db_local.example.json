@@ -1,0 +1,8 @@
+{
+  "_说明": "复制本文件为 db_local.json 再填写真实值；db_local.json 已在 .gitignore 里，不会被提交。也可以不改文件，直接用环境变量 AIRDB_HOST / AIRDB_PORT / AIRDB_USER / AIRDB_PASSWORD / AIRDB_NAME。",
+  "host": "127.0.0.1",
+  "port": 3306,
+  "user": "root",
+  "password": "你的数据库密码",
+  "database": "airticket"
+}

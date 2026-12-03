@@ -1,0 +1,11 @@
+# 算法服务的最小依赖：起服务、查库、爬虫、挖掘只需要这一个
+pymysql>=1.1
+
+# 只有「行李照片识别（/luggage）」需要下面这些，且要装 CPU 版 torch 才稳
+# （本机实测 CUDA 版 torch 会让进程在推理后崩溃，见 README）
+# ultralytics>=8.2
+# opencv-python>=4.10
+# pillow>=10.0
+
+# 注意：torch / torchvision 请按 CPU 版单独安装，例如
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
